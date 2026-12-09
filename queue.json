@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "tasks": [
+    {
+      "id": "cost-qualification",
+      "project": "yorpdev",
+      "priority": 0,
+      "title": "Verify provider-side spending controls and free-plan eligibility",
+      "status": "blocked",
+      "depends_on": [],
+      "evidence": [],
+      "blocker": "Owner or authorized integration must verify billing controls; no inference or agent execution is authorized."
+    },
+    {
+      "id": "queue-lifecycle",
+      "project": "yorpdev",
+      "priority": 0,
+      "title": "Implement durable task claims, transition journal and quota ledger",
+      "status": "pending",
+      "depends_on": [],
+      "evidence": [],
+      "blocker": ""
+    },
+    {
+      "id": "agent-adapter",
+      "project": "yorpdev",
+      "priority": 0,
+      "title": "Qualify isolated Aider adapter and authorized free-model integration",
+      "status": "pending",
+      "depends_on": [
+        "cost-qualification",
+        "queue-lifecycle"
+      ],
+      "evidence": [],
+      "blocker": ""
+    },
+    {
+      "id": "repair-review",
+      "project": "yorpdev",
+      "priority": 0,
+      "title": "Implement bounded test, repair, review and pull-request flow",
+      "status": "pending",
+      "depends_on": [
+        "agent-adapter"
+      ],
+      "evidence": [],
+      "blocker": ""
+    },
+    {
+      "id": "unattended-pilot",
+      "project": "yorpdev",
+      "priority": 1,
+      "title": "Qualify single-project unattended pilot and emergency shutdown",
+      "status": "pending",
+      "depends_on": [
+        "repair-review"
+      ],
+      "evidence": [],
+      "blocker": ""
+    }
+  ]
+}
