@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "additional_monthly_budget": 0,
+  "paid_ai_models": false,
+  "automatic_credit_purchases": false,
+  "automatic_plan_upgrades": false,
+  "local_computer_required": false,
+  "dedicated_servers": false,
+  "execution": {
+    "enabled": false,
+    "concurrent_workers": 1,
+    "max_daily_runs": 2,
+    "max_minutes_per_run": 20,
+    "max_repair_attempts": 3,
+    "preserve_progress": true,
+    "resume_after_quota_reset": true
+  },
+  "security": {
+    "production_secrets_access": false,
+    "unapproved_external_code_sharing": false,
+    "automatic_production_deployment": false,
+    "automatic_paid_fallback": false
+  }
+}
